@@ -1,0 +1,87 @@
+// Cardápio
+const PRODUTOS = [
+  {
+    id: "c1", preco: 28,
+    nome: "Cuscuz com carne de sol",
+    imagem: "recursos/imagens/cuscuz-com-carne-de-sol.jpg",
+    descricao: "Cuscuz de milho fofinho com carne de sol desfiada e cebola roxa.",
+  },
+  {
+    id: "c2", preco: 16,
+    nome: "Cuscuz com ovo e manteiga",
+    imagem: "recursos/imagens/cuscuz-com-ovo-e-manteiga.jpg",
+    descricao: "O café da manhã nordestino clássico: cuscuz, ovo frito e manteiga.",
+    precosPorUnidade: { maceio: 17 },
+  },
+  {
+    id: "c3", preco: 24,
+    nome: "Cuscuz recheado com frango",
+    imagem: "recursos/imagens/cuscuz-recheado-com-frango.jpg",
+    descricao: "Cuscuz com recheio de frango desfiado.",
+    indisponivelEm: ["aracaju"],
+  },
+  {
+    id: "m1", preco: 14,
+    nome: "Macaxeira cozida com manteiga da terra",
+    imagem: "recursos/imagens/macaxeira-cozida-com-manteiga-da-terra.jpg",
+    descricao: "Macaxeira com manteiga da terra derretida.",
+  },
+  {
+    id: "m2", preco: 18,
+    nome: "Macaxeira frita",
+    imagem: "recursos/imagens/macaxeira-frita.jpg",
+    descricao: "",
+    precosPorUnidade: { recife: 20 },
+  },
+  {
+    id: "m3", preco: 32,
+    nome: "Macaxeira com carne de sol",
+    imagem: "recursos/imagens/macaxeira-com-carne-de-sol.jpg",
+    descricao: "Macaxeira acompanhada de carne de sol.",
+  },
+  {
+    id: "m4", preco: 34,
+    nome: "Escondidinho de macaxeira com carne de sol",
+    imagem: "recursos/imagens/escondidinho-de-macaxeira-com-carne-de-sol.jpg",
+    descricao: "Purê de macaxeira cremoso gratinado com queijo coalho.",
+    indisponivelEm: ["maceio"],
+    precosPorUnidade: { aracaju: 36 },
+  },
+  {
+    id: "t1", preco: 15,
+    nome: "Tapioca com queijo coalho",
+    imagem: "recursos/imagens/tapioca-com-queijo-coalho.jpg",
+    descricao: "Tapioca recheada com queijo coalho.",
+    complementos: [
+      { nome: "Coco ralado", preco: 2 },
+      { nome: "Manteiga de garrafa", preco: 2 },
+    ],
+  },
+  {
+    id: "t2", preco: 24,
+    nome: "Tapioca com carne de sol",
+    imagem: "recursos/imagens/tapioca-com-carne-de-sol.jpg",
+    descricao: "Tapioca recheada com carne de sol desfiada e queijo coalho.",
+    complementos: [{ nome: "Queijo coalho extra", preco: 4 }],
+  },
+  {
+    id: "b1", preco: 9,
+    nome: "Suco de acerola",
+    imagem: "recursos/imagens/suco-de-acerola.jpg",
+    descricao: "Suco natural da fruta, bem gelado.",
+  },
+  {
+    id: "b2", preco: 10,
+    nome: "Suco de umbu",
+    imagem: "recursos/imagens/suco-de-umbu.jpg",
+    descricao: "Umbuzada refrescante, feita na hora.",
+    indisponivelEm: ["maceio"],
+    precosPorUnidade: { recife: 11 },
+  },
+  {
+    id: "b3", preco: 6,
+    nome: "Refrigerantes",
+    imagem: "recursos/imagens/refrigerantes.jpg",
+    descricao: "Lata 350 ml. Consulte sabores no balcão.",
+  },
+];

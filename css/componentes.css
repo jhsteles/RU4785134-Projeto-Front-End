@@ -1,0 +1,255 @@
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+.cartao {
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.imagem-prato {
+  background: var(--borda);
+  overflow: hidden;
+  aspect-ratio: 4/3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cartao .conteudo {
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+.cartao p {
+  margin: 0;
+  font-size: 0.88rem;
+  opacity: 0.8;
+}
+.preco {
+  font-weight: 700;
+  color: var(--terra);
+  font-size: 1.1rem;
+}
+.botao-interface {
+  border: 1px solid var(--borda);
+  background: var(--branco);
+  color: var(--texto);
+  border-radius: 20px;
+  padding: 6px 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  font: 500 0.9rem inherit;
+}
+.botao-interface.ativo {
+  background: var(--verde);
+  color: #fff;
+  border-color: var(--verde);
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="search"] {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  background: var(--branco);
+  color: var(--texto);
+  font: inherit;
+}
+.item-carrinho {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: 14px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+.item-carrinho .imagem-prato {
+  width: 70px;
+  aspect-ratio: 1;
+  font-size: 2.2rem;
+  border-radius: 10px;
+}
+.resumo {
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  border-radius: 14px;
+  padding: 16px;
+  margin-top: 14px;
+}
+.resumo div {
+  display: flex;
+  justify-content: space-between;
+  padding: 3px 0;
+}
+.total {
+  font-weight: 700;
+  font-size: 1.15rem;
+  border-top: 1px dashed var(--borda);
+  margin-top: 6px;
+  padding-top: 8px !important;
+}
+.duas-colunas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+@media (max-width: 700px) {
+  .duas-colunas {
+    grid-template-columns: 1fr;
+  }
+  nav {
+    order: 3;
+    flex-basis: 100%;
+    overflow-x: auto;
+  }
+  .destaque {
+    padding: 32px 20px;
+  }
+}
+.opcao {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  margin: 6px 0;
+  background: var(--branco);
+  cursor: pointer;
+}
+.modal {
+  position: fixed;
+  inset: 0;
+  background: #000a;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  overflow-y: auto;
+  z-index: 20;
+  padding: 16px;
+}
+.modal-caixa {
+  background: var(--branco);
+  border-radius: 18px;
+  padding: 24px;
+  max-width: 400px;
+  width: 100%;
+  margin: auto;
+}
+.modal-caixa label {
+  display: block;
+  margin: 10px 0 4px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.aviso-demo {
+  background: var(--creme);
+  border: 1px dashed var(--mostarda);
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  margin: 10px 0;
+}
+.erro {
+  color: #c0392b;
+  font-size: 0.88rem;
+}
+.linha-tempo {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+}
+.linha-tempo li {
+  padding: 0 0 18px 34px;
+  position: relative;
+  opacity: 0.5;
+}
+.linha-tempo li:before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 4px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--borda);
+}
+.linha-tempo li:after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  top: 20px;
+  bottom: -2px;
+  width: 2px;
+  background: var(--borda);
+}
+.linha-tempo li:last-child:after {
+  display: none;
+}
+.linha-tempo li.feito {
+  opacity: 1;
+}
+.linha-tempo li.feito:before {
+  background: var(--verde);
+}
+.linha-tempo li.atual {
+  opacity: 1;
+  font-weight: 700;
+}
+.linha-tempo li.atual:before {
+  background: var(--mostarda);
+  box-shadow: 0 0 0 5px #d99a1e44;
+}
+.secao {
+  margin: 34px 0 10px;
+}
+.imagem-prato img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.aviso {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--verde);
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 30px;
+  z-index: 30;
+}
+.item-info {
+  flex: 1;
+}
+#lista-produtos {
+  margin-top: 14px;
+}
+
+.modal-caixa .aviso-lgpd {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  font-weight: 400;
+  font-size: 0.85rem;
+  margin: 12px 0;
+}
+.aviso-lgpd input {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  accent-color: var(--verde);
+}

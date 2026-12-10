@@ -24,7 +24,6 @@ O sistema simula uma aplicação de pedidos para restaurante, com navegação en
 
 ## 🛠️ Tecnologias Utilizadas
 
-| Tecnologia 
 | HTML5 
 | CSS3 
 | JavaScript

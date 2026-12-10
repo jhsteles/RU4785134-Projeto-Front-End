@@ -6,6 +6,12 @@ Aplicação web desenvolvida com HTML, CSS e JavaScript puro, simulando o sistem
 
 ---
 
+## 🚀 Como acessar
+
+- Site publicado em: https://jhsteles.github.io/RU4785134-Projeto-Front-End
+
+---
+
 ## 📸 Visão Geral
 
 O sistema simula uma aplicação de pedidos para restaurante, com navegação entre filiais, carrinho de compras funcional, e consentimento de dados (LGPD).
@@ -65,12 +71,6 @@ raizes-do-nordeste/
     └── imagens/               # Imagens do cardápio
 
 ```
-
----
-
-## 🚀 Como acessar
-
-- Site publicado em: https://jhsteles.github.io/RU4785134-Projeto-Front-End
 
 ---
 
